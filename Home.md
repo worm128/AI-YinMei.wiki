@@ -1,1 +1,1 @@
-Welcome to the AI-YinMei wiki!
+![直播效果](https://github.com/worm128/AI-YinMei/releases/download/v1.7.6/tinywow_2024-5-6_60369513.gif)
